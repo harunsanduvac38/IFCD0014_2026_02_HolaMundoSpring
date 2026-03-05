@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="estilocalcu.css">
+</head>
+<body>
+    <h1>Calculadora</h1>
+
+    <!-- Formulario para introducir los números -->
+    <form action="/sumar" method="post">
+        <input type="number" name="s1" th:value="${num1}" placeholder="Número 1">
+        <span> + </span>
+        <input type="number" name="s2" th:value="${num2}" placeholder="Número 2">
+        <button type="submit">Sumar</button>
+    </form>
+
+    <h3 th:if="${rdo != null}">
+        <span th:text="${num1}"></span> + <span th:text="${num2}"></span> =
+        <span th:text="${rdo}"></span>
+    </h3>
+
+</body>
+</html>
